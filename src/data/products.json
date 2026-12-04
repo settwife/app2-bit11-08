@@ -1,0 +1,16 @@
+
+[
+    {
+        "id": "1",
+        "name": "coco milk",
+        "image": "https://www.kroger.com/product/images/xlarge/front/0085006637800",
+        "price": 3.99
+    },
+
+    {
+        "id": "2",
+        "name": "lolipop",
+        "image": "https://m.media-amazon.com/images/I/71me9RH3dxL.jpg",
+        "price": 4.99
+    }
+]
