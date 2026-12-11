@@ -2,15 +2,36 @@
 [
     {
         "id": "1",
-        "name": "coco milk",
-        "image": "https://www.kroger.com/product/images/xlarge/front/0085006637800",
-        "price": 3.99
+        "name": "strawberry milk",
+        "image": "https://www.okidokiasianmarket.com/cdn/shop/files/BINGGRAEBebidaLecheCoreanoSaborFresa_Halal_200ml.png?v=1760997651",
+        "price": 15
     },
 
     {
         "id": "2",
         "name": "lolipop",
         "image": "https://m.media-amazon.com/images/I/71me9RH3dxL.jpg",
-        "price": 4.99
+        "price": 10
+    },
+
+    {
+        "id": "3",
+        "name": "cupcake",
+        "image": "https://www.theppk.com/wp-content/uploads/2026/05/StrawberryCupcakesUse.jpg",
+        "price": 67
+    },
+
+    {
+        "id": "4",
+        "name": "cookie",
+        "image": "https://chelsweets.com/wp-content/uploads/2026/02/sheep-cookies-step4-2-2.jpg",
+        "price": 20
+    },
+
+    {
+        "id": "5",
+        "name": "monster",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPW2ADO-qkZ4FrXyVcRPx30L8D_RNzWyj-W9-2A9AUOg&s",
+        "price": 49
     }
 ]

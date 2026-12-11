@@ -8,7 +8,7 @@ export default function Index() {
   return (
     
     <View style={styles.container}>
-      <Text style={styles.title}>Edit src/app/index.tsx to edit this screen.</Text>
+      <Text style={styles.title}>🛒 รายการสินค้า</Text>
 
     <FlatList
     //หาข้อมูลจากไหน
@@ -39,16 +39,17 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    margin: 10,
-    padding: 15
+    paddingTop:70,
+    backgroundColor:"#fbdddd"
   },
 
      title:{
-      color: "black" , // สีอักษร
+      color: "#da2061" , // สีอักษร
       fontSize: 32 , //ขนาดอักษร
       fontWeight: 700 , // ความหนาอักษร 100-900
       fontStyle: "italic" , //เสียง
-      textAlign: "center",
-   
+      textAlign: "left",
+      alignSelf: "flex-start",
+      padding: 15
     },
 });

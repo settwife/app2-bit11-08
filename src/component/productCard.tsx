@@ -10,7 +10,8 @@ type ProductCardProps = {
 export default function ProductCard({id , name, price, image}:ProductCardProps) {
     return(
         <View style={cardStyles.box}>
-            <Image source={{uri: image}} width={70} height={70}  />
+            <Image source={{uri: image}}
+            style={cardStyles.imgg}/>
             {/* <Text style={{fontSize: 20 , fontWeight: 700 , padding:30 }}>{name}</Text> */}
             <Text style={cardStyles.te}>{name}</Text>
             <Text style={cardStyles.ta}>{price} บาท</Text>
@@ -23,27 +24,35 @@ const cardStyles = StyleSheet.create({
    
         width: "99%",
         height: 100,
-        backgroundColor: "#f7b7cd",
+        backgroundColor: "pink",
         flexDirection:"row",
         margin:5,
         padding: 15,
-        borderRadius : 10
+        borderRadius : 20,
+        alignItems: "center"
     },
     te:{
     fontSize: 20 ,
     fontWeight: 700 ,
-    alignItems: "center",
-    justifyContent: "center"
+    marginLeft: 10,
+    flex:1
     },
      ta:{
     backgroundColor: "white",
-    padding:10,
-    height:"50%",
     fontSize: 20 ,
     fontWeight: 700 ,
-    alignItems:"flex-end",
-      borderRadius : 15
-    
+    height: 50,
+    padding: 10,
+    paddingBottom: 1 ,
+    borderRadius:50,
+    color: "#da2061" 
+    },
+
+    imgg:{
+    width:70,
+    height:70,
+    borderRadius:10
+
     }
 
 })
